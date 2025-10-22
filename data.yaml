@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['With Helmet', 'Without Helmet']
+
+roboflow:
+  workspace: my-workplace-guvtv
+  project: helmet-detection-ar0n2-jzyiu
+  version: 1
+  license: MIT
+  url: https://universe.roboflow.com/my-workplace-guvtv/helmet-detection-ar0n2-jzyiu/dataset/1
